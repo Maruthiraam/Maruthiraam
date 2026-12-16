@@ -39,7 +39,8 @@ Two slave robots coordinated from one master through low-cost radio communicatio
 <h3>🟠 DOCTOR STRANGE · PORTAL</h3>
 <b>Real-time gesture effects</b><br><br>
 A computer vision experiment that tracks both hands and creates a magic portal that expands with hand movement.<br><br>
-<code>Python</code> <code>OpenCV</code> <code>MediaPipe</code>
+<code>Python</code> <code>OpenCV</code> <code>MediaPipe</code><br><br>
+<a href="https://github.com/Maruthiraam/DOOM"><b>Explore the gesture portal ↗</b></a>
 </td>
 </tr>
 <tr>
