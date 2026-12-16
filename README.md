@@ -74,12 +74,6 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-9A6F04?style=for-the-badge)
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
-## ![Transmission Links](links-heading.png)
-
-- [Swarm Dashboard](https://github.com/Maruthiraam/swarm-dashboard) — robot monitoring interface
-- [Portfolio](https://github.com/Maruthiraam/Portfolio) — personal portfolio repository
-- [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
-
 <p align="center">
   <img src="contribution-portals.svg" width="81%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
   <img src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
