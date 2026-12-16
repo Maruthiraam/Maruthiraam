@@ -77,7 +77,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
 <p align="center">
-  <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
+  <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Automatically refreshed contribution snapshot.">
 </p>
 
 
