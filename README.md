@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/refs/heads/main/doom-robotics-factory.svg" alt="Hare Shri Raam — Doctor Doom directs an automated robotics factory, with articulated assembly arms, autonomous rovers, drones and moving production lines" width="100%">
+  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/main/doom-robotics-factory.svg?v=classic-20261216" alt="Hare Shri Raam — Doctor Doom in his Latveria robotics laboratory" width="100%">
 </p>
 
 <div align="center">
