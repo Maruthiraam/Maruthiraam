@@ -81,6 +81,10 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 - [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
 <p align="center">
+  <img src="doom-cartoon.webp" width="360" alt="Doctor Doom cartoon artwork">
+</p>
+
+<p align="center">
   <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
 </p>
 
