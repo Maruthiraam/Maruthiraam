@@ -1,30 +1,98 @@
-![Hare Shri Raam — a rover takes shape in a castle laboratory](latveria.png)
+<p align="center">
+  <img src="latveria.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
+</p>
 
-<p align="center"><b>DOCTOR DOOM’S LAB &nbsp; / &nbsp; LATVERIA FIELD NOTES &nbsp; / &nbsp; ISSUE 01</b></p>
+<div align="center">
 
-# Hi, I’m Hare Shri Raam
+# HARE SHRI RAAM
 
-I study computer science at GITAM Bengaluru. I build robots that talk to each other, solve puzzles in simulation, and occasionally open portals on my laptop.
+**ROBOTICS DEVELOPER &nbsp;·&nbsp; CSE ENGINEER IN TRAINING &nbsp;·&nbsp; GITAM BENGALURU**
 
-**On my workbench** · Can a rescue robot keep sending updates after it turns a corner underground? I’m exploring a two-robot relay where one rover stays behind to pass messages while the other searches ahead.
+[![GitHub](https://img.shields.io/badge/GITHUB-183C2C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maruthiraam?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-183C2C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hare-shri-raam-n/)
+[![CodeChef](https://img.shields.io/badge/CODECHEF-183C2C?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/maruthi_raam)
 
-## From the lab
+</div>
 
-| Comic file | Project | What I built |
-| --- | --- | --- |
-| 🟢 Doctor Doom · Doombots | **SwarmX** | A controller that sends radio commands to either of two robots or moves both together. |
-| 🟠 Doctor Strange · Sling Ring | **Gesture Portal** | A webcam effect that tracks both hands and expands a portal as I spread them apart. |
-| 🔴 Iron Man · JARVIS | **Rubik’s Cube Solver** | A ROS 2 simulation that scrambles a cube, searches for a solution with IDA*, and shows each turn in RViz. |
+<p align="center">
+  <img src="command-console.gif" alt="Latveria command console — robotics engineering, autonomous systems and computer vision" width="100%">
+</p>
 
-<details>
-<summary><b>Open the equipment locker</b></summary>
+## 🟢 The Latveria Lab
 
-- **Robotics** · ROS 2 Humble, Webots, Gazebo, RViz
-- **Vision** · Python, OpenCV, MediaPipe
-- **Hardware** · Arduino, ESP32, MPU6050, nRF24L01
+I'm a B.Tech computer science student turning ideas into working robots, simulations and human-machine interfaces. My goal is to build autonomous systems that can help people in the real world.
 
-</details>
+> **Current mission:** Develop a GPS-denied rescue swarm that maintains communication through tunnels, mazes and other difficult environments.
+
+## ⚡ Project Dossiers
+
+<table>
+<tr>
+<td valign="top" width="50%">
+<h3>🟢 DOCTOR DOOM · SWARMX</h3>
+<b>Multi-robot control</b><br><br>
+Two slave robots coordinated from one master through low-cost radio communication. Select individual robots or move them together.<br><br>
+<code>ESP32</code> <code>Arduino</code> <code>nRF24L01</code><br><br>
+<a href="https://github.com/Maruthiraam/swarm-dashboard"><b>Explore the swarm dashboard ↗</b></a>
+</td>
+<td valign="top" width="50%">
+<h3>🟠 DOCTOR STRANGE · PORTAL</h3>
+<b>Real-time gesture effects</b><br><br>
+A computer vision experiment that tracks both hands and creates a magic portal that expands with hand movement.<br><br>
+<code>Python</code> <code>OpenCV</code> <code>MediaPipe</code>
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+<h3>🔴 IRON MAN · JARVIS</h3>
+<b>Rubik's cube solving simulation</b><br><br>
+A ROS 2 cube simulator with scrambling, IDA* search, move commands and RViz visualization.<br><br>
+<code>ROS 2</code> <code>Python</code> <code>IDA*</code>
+</td>
+<td valign="top" width="50%">
+<h3>🟣 LOKI · RESCUE SWARM</h3>
+<b>Self-healing relay research</b><br><br>
+Exploring two autonomous rovers that plan in a maze and relay messages when the lead robot moves beyond direct radio range.<br><br>
+<code>Webots</code> <code>A*</code> <code>Mesh networking</code>
+</td>
+</tr>
+</table>
+
+## ⚙️ The Equipment Locker
+
+**Robotics & simulation**
+
+![ROS 2](https://img.shields.io/badge/ROS%202-183C2C?style=for-the-badge&logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/GAZEBO-183C2C?style=for-the-badge)
+![RViz](https://img.shields.io/badge/RVIZ-183C2C?style=for-the-badge)
+![Webots](https://img.shields.io/badge/WEBOTS-183C2C?style=for-the-badge)
+
+**Software & perception**
+
+![Python](https://img.shields.io/badge/PYTHON-253C59?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OPENCV-253C59?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-253C59?style=for-the-badge)
+![React](https://img.shields.io/badge/REACT-253C59?style=for-the-badge&logo=react&logoColor=white)
+
+**Hardware & communication**
+
+![Arduino](https://img.shields.io/badge/ARDUINO-725027?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-725027?style=for-the-badge&logo=espressif&logoColor=white)
+![MPU6050](https://img.shields.io/badge/MPU6050-725027?style=for-the-badge)
+![nRF24L01](https://img.shields.io/badge/NRF24L01-725027?style=for-the-badge)
+
+## 📡 Transmission Links
+
+- [Swarm Dashboard](https://github.com/Maruthiraam/swarm-dashboard) — robot monitoring interface
+- [Portfolio](https://github.com/Maruthiraam/Portfolio) — personal portfolio repository
+- [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
 ---
 
-[Browse my repositories ↗](https://github.com/Maruthiraam?tab=repositories)
+<div align="center">
+
+**BUILD. SIMULATE. TEST. REPEAT.**
+
+<i>Engineer the extraordinary.</i>
+
+</div>
