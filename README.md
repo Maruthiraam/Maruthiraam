@@ -8,6 +8,8 @@
 
 **ROBOTICS DEVELOPER &nbsp;·&nbsp; CSE ENGINEER IN TRAINING &nbsp;·&nbsp; GITAM BENGALURU**
 
+**LATVERIA &nbsp;×&nbsp; THE GALACTIC FRONTIER**
+
 [![GitHub](https://img.shields.io/badge/GITHUB-183C2C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maruthiraam?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-9A6F04?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/hare-shri-raam-n/)
 [![CodeChef](https://img.shields.io/badge/CODECHEF-BA263B?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/maruthi_raam)
@@ -18,13 +20,13 @@
   <img src="command-console.svg" alt="Latveria command console — robotics engineering, autonomous systems and computer vision" width="100%">
 </p>
 
-## ![The Latveria Lab](lab-heading.png)
+## ![The Latveria Lab](lab-heading.png) &nbsp; · &nbsp; JEDI ARCHIVES
 
 I'm a B.Tech computer science student turning ideas into working robots, simulations and human-machine interfaces. My goal is to build autonomous systems that can help people in the real world.
 
 > **Current mission:** Develop a GPS-denied rescue swarm that maintains communication through tunnels, mazes and other difficult environments.
 
-## ![Project Dossiers](dossier-heading.png)
+## ![Project Dossiers](dossier-heading.png) &nbsp; · &nbsp; HOLOCRON FILES
 
 <table>
 <tr>
@@ -59,7 +61,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 </tr>
 </table>
 
-## ![The Equipment Locker](locker-heading.png)
+## ![The Equipment Locker](locker-heading.png) &nbsp; · &nbsp; GALACTIC ARMORY
 
 <img align="right" src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
 
@@ -78,7 +80,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
 <p align="center">
-  <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Automatically refreshed contribution snapshot.">
+  <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy; a miniature Darth Vader patrols beneath the grid with a red lightsaber. Automatically refreshed contribution snapshot.">
 </p>
 
 
