@@ -1,0 +1,179 @@
+name: Refresh animated contribution heatmap
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-heatmap.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-heatmap
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync contribution calendar without changing the animation
+        env:
+          PROFILE: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import calendar
+          import datetime as dt
+          import json
+          import os
+          import re
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          profile = os.environ["PROFILE"]
+          palette = ["#192e25", "#25583e", "#2c9c57", "#4bdc79", "#a1ffb4"]
+
+          # Read the public contribution grid as visitors see it.
+          class CalendarParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.cells = {}
+                  self.labels = {}
+                  self.tip = None
+                  self.parts = []
+
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "td" and "data-date" in a and "data-level" in a:
+                      self.cells[a["data-date"]] = (int(a["data-level"]), a.get("id"), a.get("aria-label", ""))
+                  if tag == "tool-tip" and a.get("for"):
+                      self.tip = a["for"]
+                      self.parts = []
+
+              def handle_data(self, data):
+                  if self.tip:
+                      self.parts.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag == "tool-tip" and self.tip:
+                      self.labels[self.tip] = " ".join(self.parts)
+                      self.tip = None
+
+          def public_calendar():
+              url = "https://github.com/users/" + urllib.parse.quote(profile, safe="") + "/contributions"
+              req = urllib.request.Request(url, headers={"User-Agent": "ProfileHeatmapSync/1.0", "Accept-Language": "en-US"})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  page = response.read().decode("utf-8")
+              parser = CalendarParser()
+              parser.feed(page)
+              days = {}
+              total = 0
+              for date, (level, ident, label) in parser.cells.items():
+                  label = parser.labels.get(ident, label)
+                  match = re.search(r"\b(No|[\d,]+)\s+contributions?\b", label, re.I)
+                  if not match:
+                      raise ValueError("missing contribution count for " + date)
+                  count = 0 if match[1].lower() == "no" else int(match[1].replace(",", ""))
+                  days[dt.date.fromisoformat(date)] = level
+                  total += count
+              return days, total
+
+          def api_calendar():
+              query = """query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                      weeks { contributionDays { date contributionLevel } }
+                    }
+                  }
+                }
+              }"""
+              payload = json.dumps({"query": query, "variables": {"login": profile}}).encode()
+              req = urllib.request.Request("https://api.github.com/graphql", data=payload, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Content-Type": "application/json",
+                  "User-Agent": "ProfileHeatmapSync/1.0",
+              })
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.load(response)
+              if result.get("errors"):
+                  raise ValueError("GitHub GraphQL query failed")
+              data = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+              levels = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+              return {dt.date.fromisoformat(day["date"]): levels[day["contributionLevel"]]
+                      for week in data["weeks"] for day in week["contributionDays"]}, data["totalContributions"]
+
+          def validate(days, total):
+              if not 350 <= len(days) <= 380 or not isinstance(total, int) or total < 0:
+                  raise ValueError("Unexpected contribution calendar size or total")
+              first, last = min(days), max(days)
+              if (last - first).days + 1 != len(days) or any(level not in range(5) for level in days.values()):
+                  raise ValueError("Incomplete or invalid contribution calendar")
+              return days, total
+
+          try:
+              days, total = validate(*public_calendar())
+          except Exception as exc:
+              print("Public calendar unavailable; trying GitHub GraphQL:", type(exc).__name__)
+              days, total = validate(*api_calendar())
+
+          # Rebuild only the static grid and labels; preserve every animation frame.
+          first, last = min(days), max(days)
+          sunday = first - dt.timedelta(days=(first.weekday() + 1) % 7)
+          boxes = []
+          months = []
+          prev_month = None
+          last_label_x = -100
+          for date, level in sorted(days.items()):
+              week, row = divmod((date - sunday).days, 7)
+              x, y = 73 + week * 19, 86 + row * 28
+              if x + 16 > 1110:
+                  raise ValueError("Calendar exceeds the SVG canvas")
+              boxes.append(f'<rect x="{x}" y="{y}" width="16" height="24" rx="3" fill="{palette[level]}"/>')
+              if date.month != prev_month:
+                  if x - last_label_x >= 57:
+                      months.append(f'<text x="{x}" y="78" fill="#93bc9e" font-size="13">{calendar.month_abbr[date.month]}</text>')
+                      last_label_x = x
+                  prev_month = date.month
+          path = Path("contribution-portals.svg")
+          text = path.read_text()
+          grid = r'(</defs>.*?<text x="23" y="33"[^>]*>)[^<]*(</text>).*?(?=<text x="23" y="127")'
+          text, n = re.subn(grid, lambda m: m[1] + f"{total:,} CONTRIBUTIONS" + m[2] + "".join(boxes + months), text, count=1, flags=re.S)
+          if n != 1:
+              raise ValueError("Could not find the contribution grid")
+          footer = r'GitHub contribution snapshot · [^<]+'
+          text, n = re.subn(footer, f"GitHub contribution snapshot · {last.day} {calendar.month_abbr[last.month]} {last.year}", text, count=1)
+          if n != 1:
+              raise ValueError("Could not find the snapshot date")
+          ET.fromstring(text)
+          path.write_text(text)
+          readme = Path("README.md")
+          current = readme.read_text()
+          updated = re.sub(r'Animated snapshot, \d{1,2} [A-Za-z]{3} \d{4}\.', "Automatically refreshed contribution snapshot.", current)
+          if updated != current:
+              readme.write_text(updated)
+          print(f"Synced {len(days)} days, {total} contributions through {last}")
+          PY
+      - name: Publish when the calendar changes
+        shell: bash
+        run: |
+          git add contribution-portals.svg README.md
+          if git diff --cached --quiet; then
+            echo "Calendar is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh animated contribution heatmap'
+          git push
