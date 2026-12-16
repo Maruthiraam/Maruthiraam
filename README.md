@@ -90,10 +90,10 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ## ![Doom vs Spider-Man: Spiral Chase](chase-heading.png)
 
 <p align="center">
-  <img src="doom-spider-spiral.gif" width="100%" alt="Doom chases Spider-Man along a continuous looping spiral across my GitHub contribution grid, snapshot 16 Dec 2026.">
+  <img src="doom-spider-powers.gif" width="100%" alt="Spider-Man swings from webs while Doctor Doom fires green energy blasts during a continuous spiral chase over my GitHub contribution grid, snapshot 16 Dec 2026.">
 </p>
 
-<sub>The chase spirals inward and outward continuously. Animated snapshot of my contributions; the live GitHub graph remains below.</sub>
+<sub>Spider-Man web-swings through a continuous spiral while Doom follows with emerald energy blasts. Animated contribution snapshot; the live GitHub graph remains below.</sub>
 
 ---
 
