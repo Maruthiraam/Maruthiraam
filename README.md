@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="marvel-arena.svg" alt="Hare Shri Raam — animated retro arcade robotics arena: 14 Marvel heroes on the left, five villains on the right, with web swinging, magical portals, energy attacks and opposing teams" width="100%">
+  <img src="doom-robotics-factory.svg" alt="Hare Shri Raam — Doctor Doom directs an automated robotics factory, with articulated assembly arms, autonomous rovers, drones and moving production lines" width="100%">
 </p>
 
 <div align="center">
@@ -83,6 +83,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 <p align="center">
   <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
 </p>
+
 
 
 
