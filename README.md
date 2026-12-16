@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/241e94dd7ab02106ed7eed68aa88ca7854518d18/doom-robotics-factory.svg" alt="Hare Shri Raam — Doctor Doom in his Latveria robotics laboratory" width="100%">
+  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/b9da4846f583a58db451aca2fa9e79c7e7ac455f/doom-robotics-factory.svg" alt="Hare Shri Raam — Doctor Doom in his Latveria robotics laboratory" width="100%">
 </p>
 
 <div align="center">
