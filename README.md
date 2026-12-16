@@ -26,7 +26,7 @@ I'm a B.Tech computer science student turning ideas into working robots, simulat
 
 > **Current mission:** Develop a GPS-denied rescue swarm that maintains communication through tunnels, mazes and other difficult environments.
 
-## ![Project Dossiers — Obi-Wan vs Darth Maul stationary lightsaber duel](dossiers-duel-stationary.svg)
+## ![Project Dossiers](dossier-heading.png)
 
 <table>
 <tr>
