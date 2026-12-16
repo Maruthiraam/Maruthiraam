@@ -87,6 +87,14 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 - [Portfolio](https://github.com/Maruthiraam/Portfolio) — personal portfolio repository
 - [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
+## 🟢 Doom's Contribution Run
+
+<p align="center">
+  <img src="doom-run.gif" width="100%" alt="Animated Doom-inspired armored runner crossing Hare Shri Raam's actual GitHub contribution heatmap as of December 16, 2026.">
+</p>
+
+<sub>Animated snapshot of my contribution grid. The live contribution graph remains below.</sub>
+
 ---
 
 <div align="center">
