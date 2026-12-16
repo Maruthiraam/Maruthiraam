@@ -20,13 +20,13 @@
   <img src="command-console.svg" alt="Latveria command console — robotics engineering, autonomous systems and computer vision" width="100%">
 </p>
 
-## ![The Latveria Lab — Jedi Archives (Yoda vs Darth Vader lightsaber duel)](lab-galactic-heading.svg)
+## ![The Latveria Lab — Jedi Archives (Yoda vs Darth Vader lightsaber duel)](https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/4ffd65fc91087150e25fa58d11d100c3360314f1/lab-galactic-heading.svg)
 
 I'm a B.Tech computer science student turning ideas into working robots, simulations and human-machine interfaces. My goal is to build autonomous systems that can help people in the real world.
 
 > **Current mission:** Develop a GPS-denied rescue swarm that maintains communication through tunnels, mazes and other difficult environments.
 
-## ![Project Dossiers — Holocron Files (Obi-Wan vs Darth Maul lightsaber duel)](dossiers-galactic-heading.svg)
+## ![Project Dossiers — Holocron Files (Obi-Wan vs Darth Maul lightsaber duel)](https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/4ffd65fc91087150e25fa58d11d100c3360314f1/dossiers-galactic-heading.svg)
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 </tr>
 </table>
 
-## ![Equipment Locker — Galactic Armory (Luke Skywalker vs Darth Vader lightsaber duel)](locker-galactic-heading.svg)
+## ![Equipment Locker — Galactic Armory (Luke Skywalker vs Darth Vader lightsaber duel)](https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/4ffd65fc91087150e25fa58d11d100c3360314f1/locker-galactic-heading.svg)
 
 <img align="right" src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
 
