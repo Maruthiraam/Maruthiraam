@@ -53,7 +53,7 @@ A ROS 2 cube simulator with scrambling, IDA* search, move commands and RViz visu
 <h3>🟣 LOKI · RESCUE SWARM</h3>
 <b>Self-healing relay research</b><br><br>
 Exploring two autonomous rovers that plan in a maze and relay messages when the lead robot moves beyond direct radio range.<br><br>
-<code>Webots</code> <code>A*</code> <code>Mesh networking</code>
+<code>Linux</code> <code>A*</code> <code>Mesh networking</code>
 </td>
 </tr>
 </table>
