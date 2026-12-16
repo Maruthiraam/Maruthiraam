@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/7a6de78e7b6232f5103f310f33af63577886c886/doom-robotics-factory.svg" alt="Hare Shri Raam — classic Doctor Doom, emerald energy and Latverian emblem" width="100%">
+  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/0b32e7310240781e41cef4b1d9834b0809e6feb2/doom-robotics-factory.svg" alt="Hare Shri Raam — classic Doctor Doom, emerald energy and Latverian emblem" width="100%">
 </p>
 
 <div align="center">
