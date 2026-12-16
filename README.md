@@ -81,6 +81,6 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 - [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
 <p align="center">
-  <img src="contribution-animation.gif" width="100%" alt="Spider-Man swings from webs while Doctor Doom fires green energy blasts during a continuous spiral chase over my GitHub contribution grid, snapshot 16 Dec 2026.">
+  <img src="contribution-portals.gif" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
 </p>
 
