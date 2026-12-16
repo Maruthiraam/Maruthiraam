@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="latveria-cinematic.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
+  <img src="latveria-hybrid.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
 </p>
 
 <div align="center">
@@ -74,33 +74,13 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-9A6F04?style=for-the-badge)
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
-**Hardware & communication**
-
-![Arduino](https://img.shields.io/badge/ARDUINO-BA263B?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-BA263B?style=for-the-badge&logo=espressif&logoColor=white)
-![MPU6050](https://img.shields.io/badge/MPU6050-BA263B?style=for-the-badge)
-![nRF24L01](https://img.shields.io/badge/NRF24L01-BA263B?style=for-the-badge)
-
 ## ![Transmission Links](links-heading.png)
 
 - [Swarm Dashboard](https://github.com/Maruthiraam/swarm-dashboard) — robot monitoring interface
 - [Portfolio](https://github.com/Maruthiraam/Portfolio) — personal portfolio repository
 - [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
-## ![Doom vs Spider-Man: Spiral Chase](chase-heading.png)
-
 <p align="center">
-  <img src="doom-spider-powers.gif" width="100%" alt="Spider-Man swings from webs while Doctor Doom fires green energy blasts during a continuous spiral chase over my GitHub contribution grid, snapshot 16 Dec 2026.">
+  <img src="contribution-animation.gif" width="100%" alt="Spider-Man swings from webs while Doctor Doom fires green energy blasts during a continuous spiral chase over my GitHub contribution grid, snapshot 16 Dec 2026.">
 </p>
 
-<sub>Spider-Man web-swings through a continuous spiral while Doom follows with emerald energy blasts. Animated contribution snapshot; the live GitHub graph remains below.</sub>
-
----
-
-<div align="center">
-
-**BUILD. SIMULATE. TEST. REPEAT.**
-
-<i>Engineer the extraordinary.</i>
-
-</div>
