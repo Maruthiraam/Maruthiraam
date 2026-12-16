@@ -60,6 +60,8 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 
 ## ![The Equipment Locker](locker-heading.png)
 
+<img align="right" src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
+
 **Robotics & simulation**
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-183C2C?style=for-the-badge&logo=ros&logoColor=white)
@@ -75,8 +77,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
 <p align="center">
-  <img src="contribution-portals.svg" width="81%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
-  <img src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
+  <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
 </p>
 
 
