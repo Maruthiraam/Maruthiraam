@@ -87,13 +87,13 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 - [Portfolio](https://github.com/Maruthiraam/Portfolio) — personal portfolio repository
 - [All repositories](https://github.com/Maruthiraam?tab=repositories) — explore my work
 
-## 🟢 Doom's Contribution Run
+## 🕸️ Doom vs Spider-Man: Spiral Chase
 
 <p align="center">
-  <img src="doom-run.gif" width="100%" alt="Animated Doom-inspired armored runner crossing Hare Shri Raam's actual GitHub contribution heatmap as of December 16, 2026.">
+  <img src="doom-spider-spiral.gif" width="100%" alt="Doom chases Spider-Man along a continuous looping spiral across my GitHub contribution grid, snapshot 16 Dec 2026.">
 </p>
 
-<sub>Animated snapshot of my contribution grid. The live contribution graph remains below.</sub>
+<sub>The chase spirals inward and outward continuously. Animated snapshot of my contributions; the live GitHub graph remains below.</sub>
 
 ---
 
