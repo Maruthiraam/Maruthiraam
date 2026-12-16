@@ -1,34 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 92" width="1120" height="92">
-<title>THE LATVERIA LAB — JEDI ARCHIVES</title>
-<defs>
-  <linearGradient id="back" x2="1" y2="0"><stop stop-color="#0a0d0c"/><stop offset=".72" stop-color="#101713"/><stop offset="1" stop-color="#080b0b"/></linearGradient>
-  <linearGradient id="metal" x2="1" y2=".7"><stop stop-color="#d9e3e4"/><stop offset=".45" stop-color="#919fa3"/><stop offset="1" stop-color="#415055"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="1118" height="90" rx="3" fill="url(#back)" stroke="#35403a" stroke-width="2"/>
-<path d="M0 0H25L55 92H0Z" fill="#58d887"/>
-<path d="M25 0H32L63 92H55Z" fill="#e9c65c"/>
-<path d="M32 0H36L67 92H63Z" fill="#e54d61"/>
-<path d="M69 87H1103" stroke="#58d887" stroke-width="2"/>
-<path d="M973 4H1117" stroke="#e9c65c" stroke-width="2"/>
-<g fill="#e9c65c" opacity=".24"><circle cx="793" cy="21" r="1.5"/><circle cx="837" cy="62" r="1"/><circle cx="1039" cy="20" r="1.5"/><circle cx="1005" cy="71" r="1.3"/><circle cx="1081" cy="47" r="1"/><circle cx="794" cy="72" r=".8"/><circle cx="737" cy="15" r="1"/></g>
-<text x="80" y="40" fill="#f5f0df" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="1.4" font-weight="800">THE LATVERIA LAB</text>
-<text x="82" y="67" fill="#e9c65c" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">JEDI ARCHIVES</text>
-<g transform="translate(916 47)">
-  <circle r="37" fill="none" stroke="#438657" stroke-width="1" stroke-dasharray="13 6 2 6" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
-  <circle r="31" fill="#2c5430" opacity=".17"/>
-  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="2.6s" repeatCount="indefinite"/>
-    <path d="M-12 7Q-23 16-26 33H25Q20 17 12 7Z" fill="#ad9470" stroke="#58452c" stroke-width="2"/>
-    <path d="M-9 8L-15 18 -1 33 12 13 7 7" fill="#d6c5a3" stroke="#6c5639" stroke-width="1.5"/>
-    <path d="M-15 -5Q-30 -19 -40 -19Q-36 -7 -19 1L-13 1M15 -5Q30 -19 40 -19Q36 -7 19 1L13 1" fill="#87ad70" stroke="#2f5732" stroke-width="2"/>
-    <path d="M-19 -5Q-29 -12 -32 -13M19 -5Q29 -12 32 -13" stroke="#c7c082" stroke-width="1.4" fill="none"/>
-    <path d="M-18 -11Q-17 -27 0 -27Q18 -27 19 -11L17 2Q15 12 0 14Q-14 12 -18 2Z" fill="#85af70" stroke="#345c32" stroke-width="2"/>
-    <path d="M-13 -14Q-8 -17 -3 -14M13 -14Q8 -17 3 -14M-3 -21Q0 -23 3 -21" fill="none" stroke="#527e44" stroke-width="1.7" stroke-linecap="round"/>
-    <path d="M-14 -7Q-8 -11 -3 -7M14 -7Q8 -11 3 -7" stroke="#36512d" stroke-width="2" fill="none"/>
-    <ellipse cx="-8" cy="-6" rx="4.3" ry="2.6" fill="#f0ead5"/><ellipse cx="8" cy="-6" rx="4.3" ry="2.6" fill="#f0ead5"/><circle cx="-8" cy="-6" r="1.8" fill="#432e1a"/><circle cx="8" cy="-6" r="1.8" fill="#432e1a"/>
-    <path d="M-2 -4L-4 1 1 3 4 1M-6 6Q0 4 6 6M-8 9Q0 12 8 9" stroke="#4c6d39" stroke-width="1.3" fill="none" stroke-linecap="round"/>
-    <path d="M25 21L32 15" stroke="#b6c2c4" stroke-width="5" stroke-linecap="round"/><path d="M32 15L62 -19" stroke="#58f68b" stroke-width="8" stroke-linecap="round" opacity=".2"/><path d="M32 15L62 -19" stroke="#52e779" stroke-width="4.5" stroke-linecap="round"/><path d="M32 15L62 -19" stroke="#f5fff7" stroke-width="1.8" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="142" viewBox="0 0 1120 142">
+<title>THE LATVERIA LAB — JEDI ARCHIVES; a continuous lightsaber duel along the top edge</title>
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#090d0c"/><stop offset=".74" stop-color="#151b15"/><stop offset="1" stop-color="#080c0b"/></linearGradient></defs>
+<g transform="translate(0 58)">
+<rect x="1" y="1" width="1118" height="82" rx="3" fill="url(#bg)" stroke="#39433b" stroke-width="2"/>
+<path d="M0 0H25L55 84H0Z" fill="#5bd687"/><path d="M25 0H32L63 84H55Z" fill="#e9c55d"/><path d="M32 0H36L67 84H63Z" fill="#e64960"/><path d="M70 79H1103" stroke="#5bd687" stroke-width="2"/><path d="M973 4H1117" stroke="#e9c55d" stroke-width="2"/>
+<text x="78" y="38" fill="#f5f0df" font-family="Arial, Helvetica, sans-serif" font-size="32" letter-spacing="1.2" font-weight="800">THE LATVERIA LAB</text>
+<text x="80" y="62" fill="#e9c55d" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.8">JEDI ARCHIVES</text>
+<g transform="translate(1046 29)"><path d="M0 0H12L-1 22H-13Z" fill="#5bd687"/><path d="M22 0H34L21 22H9Z" fill="#e9c55d"/><path d="M44 0H56L43 22H31Z" fill="#e64960"/></g>
 </g>
-<g transform="translate(1046 38)"><path d="M0 0H12L-1 22H-13Z" fill="#58d887"/><path d="M22 0H34L21 22H9Z" fill="#e9c65c"/><path d="M44 0H56L43 22H31Z" fill="#e54d61"/></g>
+<!-- A subtle platform edge below the fighters. -->
+<path d="M68 58H1103" stroke="#5bd687" stroke-width="1" opacity=".5"/>
+<g transform="translate(164 57)"><animateTransform attributeName="transform" type="translate" values="164 57;304 57;439 57;497 57;458 49;498 57;460 57;498 57;414 57;274 57;164 57" keyTimes="0;.12;.23;.34;.42;.5;.59;.68;.78;.9;1" dur="8.8s" repeatCount="indefinite"/><ellipse cy="2" rx="12" ry="1.7" fill="#82928a" opacity=".3"/><g transform="scale(1 1)"><g fill="#869a68" stroke="#364e2c" stroke-width=".7"><path d="M-8 -3L-11 0H-3L-2 -3Z"/><path d="M2 -3L3 0H11L8 -3Z"/></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.3;0 0" dur=".42s" repeatCount="indefinite"/><path d="M-6 -19 Q-19 -28 -24 -27 Q-22 -17 -10 -15 L-7 -15 M6 -19 Q19 -28 24 -27 Q22 -17 10 -15 L7 -15" fill="#7dba73" stroke="#34542f" stroke-width="1.2"/>
+<path d="M-10 -21 Q-10 -33 0 -33 Q11 -33 11 -21L9 -16 Q0 -11 -9 -16Z" fill="#8abf78" stroke="#365939" stroke-width="1.3"/>
+<path d="M-7 -26 Q-4 -28 -1 -26 M1 -26 Q4 -28 7 -26" stroke="#43643c" stroke-width="1.1" fill="none"/>
+<path d="M-6 -23H-2 M2 -23H6" stroke="#e9f6da" stroke-width="2" stroke-linecap="round"/><path d="M-5 -23H-4 M3 -23H4 M-2 -18 Q0 -20 3 -18" stroke="#273022" stroke-width="1.1" fill="none"/>
+<path d="M-7 -14 L-14 -9 -16 -1 13 -1 12 -9 6 -14Z" fill="#a9926a" stroke="#665137" stroke-width="1.2"/><path d="M-5 -14L-2 -6 5 -14L8 -10 2 -2" fill="none" stroke="#dfc79b" stroke-width="2.2"/>
+<path d="M5 -12L10 -17 12 -17" stroke="#b8a078" stroke-width="5" stroke-linecap="round"/><g><animateTransform attributeName="transform" type="rotate" values="-38 12 -17;12 12 -17;-18 12 -17;34 12 -17;-46 12 -17;10 12 -17;-38 12 -17" keyTimes="0;.25;.36;.46;.57;.7;1" dur="8.8s" repeatCount="indefinite"/><path d="M8 -17H17" stroke="#b6c4c7" stroke-width="3.3" stroke-linecap="round"/><path d="M10 -17H12" stroke="#303a40" stroke-width="3.6"/><g><path d="M17 -17H48" stroke="#4df67f" stroke-width="8" stroke-linecap="round" opacity=".2"/><path d="M17 -17H48" stroke="#4df67f" stroke-width="3.7" stroke-linecap="round"/><path d="M17 -17H48" stroke="#f0fff4" stroke-width="1.35" stroke-linecap="round"/></g></g></g></g></g>
+<g transform="translate(904 57)"><animateTransform attributeName="transform" type="translate" values="904 57;764 57;629 57;571 57;610 49;570 57;608 57;570 57;654 57;794 57;904 57" keyTimes="0;.12;.23;.34;.42;.5;.59;.68;.78;.9;1" dur="8.8s" repeatCount="indefinite"/><ellipse cy="2" rx="12" ry="1.7" fill="#82928a" opacity=".3"/><g transform="scale(-1 1)"><g fill="#20232a" stroke="#77808a" stroke-width=".7"><path d="M-5 -15L-7 -7 -9 -1 -3 0 -1 -6 1 -14Z"><animateTransform attributeName="transform" type="rotate" values="-13 -4 -15;15 -4 -15;-13 -4 -15" dur=".42s" repeatCount="indefinite"/></path><path d="M1 -14L2 -7 5 0 11 -1 7 -7 6 -15Z"><animateTransform attributeName="transform" type="rotate" values="15 4 -15;-13 4 -15;15 4 -15" dur=".42s" repeatCount="indefinite"/></path></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.3;0 0" dur=".42s" repeatCount="indefinite"/><path d="M-7 -30L-14 -18 -15 -2 13 -2 9 -25Z" fill="#11141b" stroke="#4d5560" stroke-width="1.4"/><path d="M-7 -31L-10 -16 -6 -12 6 -12 9 -26 5 -31Z" fill="#272c33" stroke="#737b86" stroke-width="1.2"/>
+<rect x="-4" y="-24" width="8" height="6" rx="1" fill="#08090b" stroke="#a6adb8" stroke-width=".7"/><rect x="-3" y="-23" width="1.7" height="1.8" fill="#ed4e4d"/><rect x="0" y="-23" width="1.7" height="1.8" fill="#59d878"/><path d="M-2 -20H3" stroke="#a8b3bb" stroke-width=".8"/>
+<path d="M-11 -35Q-10 -48 0 -48Q11 -48 11 -35L14 -31 6 -29 3 -32 -3 -32 -7 -29 -14 -31Z" fill="#13161b" stroke="#8c959f" stroke-width="1.3"/>
+<path d="M-6 -43Q0 -47 6 -43" fill="none" stroke="#858d97" stroke-width=".9"/><path d="M-8 -39L-1 -37 -3 -34 -7 -35Z M8 -39L1 -37 3 -34 7 -35Z" fill="#060709" stroke="#7b838d" stroke-width=".7"/>
+<path d="M0 -37L-4 -31H4Z" fill="#555f69" stroke="#10131a" stroke-width=".8"/><path d="M-1 -33V-31M1 -33V-31" stroke="#11151a" stroke-width=".9"/>
+<path d="M6 -28L11 -22 12 -17" stroke="#33383f" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="12" cy="-17" r="2.3" fill="#555d64"/><g><animateTransform attributeName="transform" type="rotate" values="-38 12 -17;12 12 -17;-18 12 -17;34 12 -17;-46 12 -17;10 12 -17;-38 12 -17" keyTimes="0;.25;.36;.46;.57;.7;1" dur="8.8s" repeatCount="indefinite"/><path d="M8 -17H17" stroke="#b6c4c7" stroke-width="3.3" stroke-linecap="round"/><path d="M10 -17H12" stroke="#303a40" stroke-width="3.6"/><g><path d="M17 -17H48" stroke="#ff334e" stroke-width="8" stroke-linecap="round" opacity=".2"/><path d="M17 -17H48" stroke="#ff334e" stroke-width="3.7" stroke-linecap="round"/><path d="M17 -17H48" stroke="#fff0f1" stroke-width="1.35" stroke-linecap="round"/></g></g></g></g></g>
+<g transform="translate(534 39)" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;1;0;0;1;0;0" keyTimes="0;.32;.34;.39;.48;.5;.55;.66;.68;.73;1" dur="8.8s" repeatCount="indefinite"/><circle r="7" fill="#fff7d3" opacity=".22"/><circle r="3" fill="#fffde8"/><path d="M-3 -4L-9 -11M4 -3L12 -8M6 2L15 2M3 4L9 11M-4 4L-10 10M-5 0L-14 -1" stroke="#ffda82" stroke-width="1.3" stroke-linecap="round"/></g>
 </svg>
 

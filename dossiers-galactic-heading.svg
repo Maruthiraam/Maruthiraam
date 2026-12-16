@@ -1,35 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 92" width="1120" height="92">
-<title>PROJECT DOSSIERS — HOLOCRON FILES</title>
-<defs>
-  <linearGradient id="back" x2="1" y2="0"><stop stop-color="#0a0d0c"/><stop offset=".72" stop-color="#101713"/><stop offset="1" stop-color="#080b0b"/></linearGradient>
-  <linearGradient id="metal" x2="1" y2=".7"><stop stop-color="#d9e3e4"/><stop offset=".45" stop-color="#919fa3"/><stop offset="1" stop-color="#415055"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="1118" height="90" rx="3" fill="url(#back)" stroke="#35403a" stroke-width="2"/>
-<path d="M0 0H25L55 92H0Z" fill="#e7c357"/>
-<path d="M25 0H32L63 92H55Z" fill="#e4776f"/>
-<path d="M32 0H36L67 92H63Z" fill="#49d58b"/>
-<path d="M69 87H1103" stroke="#e7c357" stroke-width="2"/>
-<path d="M973 4H1117" stroke="#e4776f" stroke-width="2"/>
-<g fill="#e4776f" opacity=".24"><circle cx="793" cy="21" r="1.5"/><circle cx="837" cy="62" r="1"/><circle cx="1039" cy="20" r="1.5"/><circle cx="1005" cy="71" r="1.3"/><circle cx="1081" cy="47" r="1"/><circle cx="794" cy="72" r=".8"/><circle cx="737" cy="15" r="1"/></g>
-<text x="80" y="40" fill="#f5f0df" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="1.4" font-weight="800">PROJECT DOSSIERS</text>
-<text x="82" y="67" fill="#e4776f" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">HOLOCRON FILES</text>
-<g transform="translate(922 47)">
-  <circle r="37" fill="none" stroke="#a23640" stroke-width="1" stroke-dasharray="10 5 3 5" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="17s" repeatCount="indefinite"/></circle>
-  <path d="M-14 4L-33 34H32L14 4Z" fill="#111318" stroke="#59616b" stroke-width="1.5"/>
-  <path d="M-14 7L-17 30H17L14 7Z" fill="#252b31" stroke="#6c747b" stroke-width="1.4"/>
-  <path d="M-12 18H12V30H-12Z" fill="#080a0c" stroke="#a2a9af" stroke-width="1"/>
-  <rect x="-9" y="20" width="4" height="3" fill="#ed434b"><animate attributeName="opacity" values="1;.35;1" dur="1s" repeatCount="indefinite"/></rect>
-  <rect x="-3" y="20" width="4" height="3" fill="#5bd974"/><rect x="3" y="20" width="5" height="3" fill="#b3cfe5"/><path d="M-8 26H8" stroke="#abb4bc" stroke-width="1"/>
-  <path d="M-25 3Q-21 -1 -22 -14Q-22 -35 0 -35Q22 -35 22 -14Q21 -1 25 3L13 8 7 4 -7 4 -13 8Z" fill="#0d0f13" stroke="#77818a" stroke-width="1.8"/>
-  <path d="M-16 -17Q-14 -30 0 -31Q14 -30 16 -17M-19 -10L-24 1M19 -10L24 1" fill="none" stroke="#667078" stroke-width="2" stroke-linecap="round"/>
-  <path d="M-15 -15L-3 -13 -5 -7 -13 -8Z M15 -15L3 -13 5 -7 13 -8Z" fill="#060606" stroke="#b0b6bd" stroke-width="1.1"/>
-  <path d="M0 -13L-4 -5 -8 4 8 4 4 -5Z" fill="#4b535c" stroke="#0a0c0e" stroke-width="1.4"/>
-  <path d="M-3 -1V4M0 -3V4M3 -1V4" stroke="#0b0d0f" stroke-width="1.5"/>
-  <path d="M-14 -7L-18 1 -10 4M14 -7L18 1 10 4" fill="none" stroke="#92999e" stroke-width="1.2"/>
-  <g><animateTransform attributeName="transform" type="rotate" values="-4 36 22;8 36 22;-4 36 22" dur="2s" repeatCount="indefinite"/>
-  <path d="M29 29L37 20" stroke="#bac0c8" stroke-width="5" stroke-linecap="round"/><path d="M37 20L69 -17" stroke="#f12636" stroke-width="9" opacity=".2" stroke-linecap="round"/><path d="M37 20L69 -17" stroke="#ff3346" stroke-width="4.4" stroke-linecap="round"/><path d="M37 20L69 -17" stroke="#fff0f0" stroke-width="1.8" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="142" viewBox="0 0 1120 142">
+<title>PROJECT DOSSIERS — HOLOCRON FILES; a continuous lightsaber duel along the top edge</title>
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#090d0c"/><stop offset=".74" stop-color="#151b15"/><stop offset="1" stop-color="#080c0b"/></linearGradient></defs>
+<g transform="translate(0 58)">
+<rect x="1" y="1" width="1118" height="82" rx="3" fill="url(#bg)" stroke="#39433b" stroke-width="2"/>
+<path d="M0 0H25L55 84H0Z" fill="#e7c358"/><path d="M25 0H32L63 84H55Z" fill="#f0756d"/><path d="M32 0H36L67 84H63Z" fill="#4fd891"/><path d="M70 79H1103" stroke="#e7c358" stroke-width="2"/><path d="M973 4H1117" stroke="#f0756d" stroke-width="2"/>
+<text x="78" y="38" fill="#f5f0df" font-family="Arial, Helvetica, sans-serif" font-size="32" letter-spacing="1.2" font-weight="800">PROJECT DOSSIERS</text>
+<text x="80" y="62" fill="#f0756d" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.8">HOLOCRON FILES</text>
+<g transform="translate(1046 29)"><path d="M0 0H12L-1 22H-13Z" fill="#e7c358"/><path d="M22 0H34L21 22H9Z" fill="#f0756d"/><path d="M44 0H56L43 22H31Z" fill="#4fd891"/></g>
 </g>
-<g transform="translate(1046 38)"><path d="M0 0H12L-1 22H-13Z" fill="#e7c357"/><path d="M22 0H34L21 22H9Z" fill="#e4776f"/><path d="M44 0H56L43 22H31Z" fill="#49d58b"/></g>
+<!-- A subtle platform edge below the fighters. -->
+<path d="M68 58H1103" stroke="#e7c358" stroke-width="1" opacity=".5"/>
+<g transform="translate(224 57)"><animateTransform attributeName="transform" type="translate" values="224 57;364 57;499 57;557 57;518 49;558 57;520 57;558 57;474 57;334 57;224 57" keyTimes="0;.12;.23;.34;.42;.5;.59;.68;.78;.9;1" dur="9.4s" repeatCount="indefinite"/><ellipse cy="2" rx="12" ry="1.7" fill="#82928a" opacity=".3"/><g transform="scale(1 1)"><g fill="#634c34" stroke="#77808a" stroke-width=".7"><path d="M-5 -15L-7 -7 -9 -1 -3 0 -1 -6 1 -14Z"><animateTransform attributeName="transform" type="rotate" values="-13 -4 -15;15 -4 -15;-13 -4 -15" dur=".42s" repeatCount="indefinite"/></path><path d="M1 -14L2 -7 5 0 11 -1 7 -7 6 -15Z"><animateTransform attributeName="transform" type="rotate" values="15 4 -15;-13 4 -15;15 4 -15" dur=".42s" repeatCount="indefinite"/></path></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.3;0 0" dur=".42s" repeatCount="indefinite"/><path d="M-6 -33Q-10 -38 -7 -44Q0 -48 7 -44L9 -38 5 -32Z" fill="#d4aa83" stroke="#755739" stroke-width="1.2"/><path d="M-8 -41Q-8 -48 0 -48Q8 -48 9 -39L4 -43 -5 -40Z" fill="#8d622d" stroke="#725126" stroke-width="1.2"/><path d="M-6 -36 L-2 -31 4 -31 6 -35 3 -33 -2 -34Z" fill="#936431"/><path d="M1 -39H5" stroke="#43322b" stroke-width="1"/>
+<path d="M-7 -32L-12 -27 -13 -12 -6 -14 6 -14 9 -29 4 -32Z" fill="#bfa980" stroke="#725b38" stroke-width="1.2"/><path d="M-6 -31L1 -19 6 -31M-8 -18L6 -18" fill="none" stroke="#e7d2aa" stroke-width="2.3"/><path d="M-8 -16H6" stroke="#765034" stroke-width="3"/><path d="M5 -28L11 -22 12 -17" stroke="#b9a076" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="12" cy="-17" r="2.4" fill="#d6b08d"/><g><animateTransform attributeName="transform" type="rotate" values="-38 12 -17;12 12 -17;-18 12 -17;34 12 -17;-46 12 -17;10 12 -17;-38 12 -17" keyTimes="0;.25;.36;.46;.57;.7;1" dur="9.4s" repeatCount="indefinite"/><path d="M8 -17H17" stroke="#b6c4c7" stroke-width="3.3" stroke-linecap="round"/><path d="M10 -17H12" stroke="#303a40" stroke-width="3.6"/><g><path d="M17 -17H48" stroke="#4fa4ff" stroke-width="8" stroke-linecap="round" opacity=".2"/><path d="M17 -17H48" stroke="#4fa4ff" stroke-width="3.7" stroke-linecap="round"/><path d="M17 -17H48" stroke="#f3faff" stroke-width="1.35" stroke-linecap="round"/></g></g></g></g></g>
+<g transform="translate(964 57)"><animateTransform attributeName="transform" type="translate" values="964 57;824 57;689 57;631 57;670 49;630 57;668 57;630 57;714 57;854 57;964 57" keyTimes="0;.12;.23;.34;.42;.5;.59;.68;.78;.9;1" dur="9.4s" repeatCount="indefinite"/><ellipse cy="2" rx="12" ry="1.7" fill="#82928a" opacity=".3"/><g transform="scale(-1 1)"><g fill="#20232a" stroke="#77808a" stroke-width=".7"><path d="M-5 -15L-7 -7 -9 -1 -3 0 -1 -6 1 -14Z"><animateTransform attributeName="transform" type="rotate" values="-13 -4 -15;15 -4 -15;-13 -4 -15" dur=".42s" repeatCount="indefinite"/></path><path d="M1 -14L2 -7 5 0 11 -1 7 -7 6 -15Z"><animateTransform attributeName="transform" type="rotate" values="15 4 -15;-13 4 -15;15 4 -15" dur=".42s" repeatCount="indefinite"/></path></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.3;0 0" dur=".42s" repeatCount="indefinite"/><path d="M-7 -31L-13 -22 -15 -2 15 -2 10 -25 6 -31Z" fill="#17161b" stroke="#60616b" stroke-width="1.2"/><path d="M-8 -31L-9 -17 8 -16 9 -28Z" fill="#353139" stroke="#6c6268" stroke-width="1.2"/>
+<path d="M-8 -33L-9 -42 -5 -46 6 -46 9 -42 8 -34 4 -31 -4 -31Z" fill="#b73e3d" stroke="#4d2023" stroke-width="1.2"/>
+<path d="M-7 -43L-10 -49 -5 -46M-2 -46L-2 -51 1 -46M5 -45L9 -49 7 -43" fill="#d1b8a3" stroke="#5c3e37" stroke-width=".8"/>
+<path d="M-7 -42L-3 -40 -5 -37 -1 -35 -3 -32M7 -42L3 -40 5 -37 1 -35 3 -32M0 -46V-41" stroke="#282124" stroke-width="2" fill="none"/>
+<path d="M-6 -39H-3M3 -39H6" stroke="#ffdc73" stroke-width="1.5"/><path d="M6 -28L11 -22 12 -17" stroke="#38353d" stroke-width="5" fill="none" stroke-linecap="round"/><g><animateTransform attributeName="transform" type="rotate" values="-38 12 -17;12 12 -17;-18 12 -17;34 12 -17;-46 12 -17;10 12 -17;-38 12 -17" keyTimes="0;.25;.36;.46;.57;.7;1" dur="9.4s" repeatCount="indefinite"/><path d="M8 -17H17" stroke="#b6c4c7" stroke-width="3.3" stroke-linecap="round"/><path d="M10 -17H12" stroke="#303a40" stroke-width="3.6"/><g><path d="M17 -17H48" stroke="#ff334e" stroke-width="8" stroke-linecap="round" opacity=".2"/><path d="M17 -17H48" stroke="#ff334e" stroke-width="3.7" stroke-linecap="round"/><path d="M17 -17H48" stroke="#fff0f1" stroke-width="1.35" stroke-linecap="round"/></g><path d="M8 -17H-21" stroke="#ff334e" stroke-width="7" stroke-linecap="round" opacity=".18"/><path d="M8 -17H-21" stroke="#ff334e" stroke-width="3.6" stroke-linecap="round"/><path d="M8 -17H-21" stroke="#fff0f1" stroke-width="1.25" stroke-linecap="round"/></g></g></g></g>
+<g transform="translate(594 39)" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;1;0;0;1;0;0" keyTimes="0;.32;.34;.39;.48;.5;.55;.66;.68;.73;1" dur="9.4s" repeatCount="indefinite"/><circle r="7" fill="#fff7d3" opacity=".22"/><circle r="3" fill="#fffde8"/><path d="M-3 -4L-9 -11M4 -3L12 -8M6 2L15 2M3 4L9 11M-4 4L-10 10M-5 0L-14 -1" stroke="#ffda82" stroke-width="1.3" stroke-linecap="round"/></g>
 </svg>
 

@@ -20,13 +20,13 @@
   <img src="command-console.svg" alt="Latveria command console — robotics engineering, autonomous systems and computer vision" width="100%">
 </p>
 
-## ![The Latveria Lab — Jedi Archives (animated Yoda)](lab-galactic-heading.svg)
+## ![The Latveria Lab — Jedi Archives (Yoda vs Darth Vader lightsaber duel)](lab-galactic-heading.svg)
 
 I'm a B.Tech computer science student turning ideas into working robots, simulations and human-machine interfaces. My goal is to build autonomous systems that can help people in the real world.
 
 > **Current mission:** Develop a GPS-denied rescue swarm that maintains communication through tunnels, mazes and other difficult environments.
 
-## ![Project Dossiers — Holocron Files (animated Darth Vader)](dossiers-galactic-heading.svg)
+## ![Project Dossiers — Holocron Files (Obi-Wan vs Darth Maul lightsaber duel)](dossiers-galactic-heading.svg)
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 </tr>
 </table>
 
-## ![Equipment Locker — Galactic Armory (animated R2-D2 and BB-8)](locker-galactic-heading.svg)
+## ![Equipment Locker — Galactic Armory (Luke Skywalker vs Darth Vader lightsaber duel)](locker-galactic-heading.svg)
 
 <img align="right" src="doom-chase-side.svg" width="18%" alt="Doctor Doom says: You can’t escape from me!">
 
@@ -82,6 +82,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 <p align="center">
   <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy; a miniature Darth Vader patrols beneath the grid with a red lightsaber. Automatically refreshed contribution snapshot.">
 </p>
+
 
 
 
