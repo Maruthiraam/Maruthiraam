@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="latveria-hybrid.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
+  <img src="marvel-battle.svg" alt="Hare Shri Raam — animated Marvel-inspired robotics battlefield with 18 heroes and villains, magic, armor, projectiles and robotic machinery" width="100%">
 </p>
 
 <div align="center">
@@ -83,4 +83,5 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 <p align="center">
   <img src="contribution-portals.svg" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy. Animated snapshot, 16 Dec 2026.">
 </p>
+
 
