@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="latveria.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
+  <img src="latveria-cinematic.png" alt="Hare Shri Raam — Latveria robotics laboratory" width="100%">
 </p>
 
 <div align="center">
