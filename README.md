@@ -31,7 +31,7 @@ I'm a B.Tech computer science student turning ideas into working robots, simulat
 <table>
 <tr>
 <td valign="top" width="50%">
-<h3>🟢 DOCTOR DOOM · SWARMX</h3>
+<h3><img src="incursion-bullet.svg" width="32" height="19" alt="Animated incursion"> DOCTOR DOOM · SWARMX</h3>
 <b>Multi-robot control</b><br><br>
 Two slave robots coordinated from one master through low-cost radio communication. Select individual robots or move them together.<br><br>
 <code>ESP32</code> <code>Arduino</code> <code>nRF24L01</code><br><br>
@@ -47,13 +47,13 @@ A computer vision experiment that tracks both hands and creates a magic portal t
 </tr>
 <tr>
 <td valign="top" width="50%">
-<h3>🔴 IRON MAN · JARVIS</h3>
+<h3><img src="incursion-bullet.svg" width="32" height="19" alt="Animated incursion"> IRON MAN · JARVIS</h3>
 <b>Rubik's cube solving simulation</b><br><br>
 A ROS 2 cube simulator with scrambling, IDA* search, move commands and RViz visualization.<br><br>
 <code>ROS 2</code> <code>Python</code> <code>IDA*</code>
 </td>
 <td valign="top" width="50%">
-<h3>🟣 LOKI · RESCUE SWARM</h3>
+<h3><img src="incursion-bullet.svg" width="32" height="19" alt="Animated incursion"> LOKI · RESCUE SWARM</h3>
 <b>Self-healing relay research</b><br><br>
 Exploring two autonomous rovers that plan in a maze and relay messages when the lead robot moves beyond direct radio range.<br><br>
 <code>Linux</code> <code>A*</code> <code>Mesh networking</code>
