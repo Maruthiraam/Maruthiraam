@@ -32,6 +32,7 @@ jobs:
           import calendar
           import datetime as dt
           import json
+          import hashlib
           import os
           import re
           import urllib.parse
@@ -70,8 +71,15 @@ jobs:
                       self.tip = None
 
           def public_calendar():
+              # Request a fresh response rather than a cached contribution page.
               url = "https://github.com/users/" + urllib.parse.quote(profile, safe="") + "/contributions"
-              req = urllib.request.Request(url, headers={"User-Agent": "ProfileHeatmapSync/1.0", "Accept-Language": "en-US"})
+              url += "?_heatmap_sync=" + str(int(dt.datetime.now(dt.timezone.utc).timestamp()))
+              req = urllib.request.Request(url, headers={
+                  "User-Agent": "ProfileHeatmapSync/1.1",
+                  "Accept-Language": "en-US",
+                  "Cache-Control": "no-cache",
+                  "Pragma": "no-cache",
+              })
               with urllib.request.urlopen(req, timeout=30) as response:
                   page = response.read().decode("utf-8")
               parser = CalendarParser()
@@ -161,6 +169,13 @@ jobs:
           readme = Path("README.md")
           current = readme.read_text()
           updated = re.sub(r'Animated snapshot, \d{1,2} [A-Za-z]{3} \d{4}\.', "Automatically refreshed contribution snapshot.", current)
+          # The content-derived version forces browsers and GitHub's image proxy
+          # to load the new SVG whenever the contribution graph changes.
+          version = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+          image_url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main/contribution-portals.svg?v={version}"
+          updated, n = re.subn(r'src="(?:https://raw\.githubusercontent\.com/[^"\n]+/main/)?contribution-portals\.svg(?:\?v=[0-9a-f]+)?"', f'src="{image_url}"', updated, count=1)
+          if n != 1:
+              raise ValueError("Could not find the heatmap image in README")
           if updated != current:
               readme.write_text(updated)
           print(f"Synced {len(days)} days, {total} contributions through {last}")
