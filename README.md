@@ -38,7 +38,7 @@ Two slave robots coordinated from one master through low-cost radio communicatio
 <a href="https://github.com/Maruthiraam/swarm-dashboard"><b>Explore the swarm dashboard ↗</b></a>
 </td>
 <td valign="top" width="50%">
-<h3>🟠 DOCTOR STRANGE · PORTAL</h3>
+<h3><img src="incursion-bullet.svg" width="32" height="19" alt="Animated incursion"> DOCTOR STRANGE · PORTAL</h3>
 <b>Real-time gesture effects</b><br><br>
 A computer vision experiment that tracks both hands and creates a magic portal that expands with hand movement.<br><br>
 <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code><br><br>
