@@ -80,7 +80,7 @@ Exploring two autonomous rovers that plan in a maze and relay messages when the 
 ![React](https://img.shields.io/badge/REACT-9A6F04?style=for-the-badge&logo=react&logoColor=white)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/main/contribution-portals.svg?v=005d9ae06e2453b1" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy; a miniature Darth Vader patrols beneath the grid with a red lightsaber. Automatically refreshed contribution snapshot.">
+  <img src="https://raw.githubusercontent.com/Maruthiraam/Maruthiraam/main/contribution-portals.svg?v=00c628af4c648240" width="100%" alt="Spider-Man swings through orange magic portals linking opposite edges of my contribution grid as Doctor Doom chases and casts green energy; a miniature Darth Vader patrols beneath the grid with a red lightsaber. Automatically refreshed contribution snapshot.">
 </p>
 
 
